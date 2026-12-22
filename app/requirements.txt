@@ -51,7 +51,7 @@ sqlite-vec>=0.1.0
 # cuDNN8 runtime libraries in the CUDA 12.6 + cuDNN9 runtime. Its alignment
 # module imports only a tiny Punkt sentence-span API; app/nltk provides that
 # compatibility shim so the image does not need the full NLTK distribution.
-transformers==5.10.1
+transformers==5.25.0
 speechbrain==1.1.2
 # Voice enhancement / noise reduction (optional — loaded only when DENOISE_MODEL != "none")
 deepfilternet==0.5.6
